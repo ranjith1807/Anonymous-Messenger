@@ -1,6 +1,6 @@
 # Anonymous Messenger
 
-A small React web app for sending a message to Ranjith and viewing recent messages. Visitors enter a name and message; the app stores submissions in Firebase Realtime Database and displays up to the five latest messages.
+A small React web app for sending a message to a person and viewing recent messages. Visitors enter a name and message; the app stores submissions in Firebase Realtime Database and displays up to the five latest messages.
 
 > **Privacy note:** The app asks for and displays the sender's name, so messages are not anonymous in the strict sense. Messages are sent to the configured Firebase database. Do not submit sensitive or private information.
 
